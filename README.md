@@ -9,12 +9,6 @@ I publish my content on my YouTube channel [audibert](https://www.youtube.com/@a
 [![FOLLOW](https://custom-icon-badges.demolab.com/github/followers/matheusaudibert?color=000000&label=FOLLOW&logo=github&logoColor=white&style=for-the-badge&labelColor=000000)](https://github.com/matheusaudibert?tab=followers)
 [![STARS](https://custom-icon-badges.demolab.com/github/stars/matheusaudibert?color=000000&label=STARS&logo=star&logoColor=white&style=for-the-badge&labelColor=000000)](https://github.com/matheusaudibert?tab=repositories&sort=stargazers)
 
-#### Latest videos
-
-[![YouTube Card](https://youtube-cards.audibert.dev/api/aO3A4S2ag8s?background_color=000000&border_radius=0)](https://youtube.com/watch?v=aO3A4S2ag8s)
-[![YouTube Card](https://youtube-cards.audibert.dev/api/RcBNKG2X6jU?background_color=000000&border_radius=0)](https://youtube.com/watch?v=RcBNKG2X6jU)
-[![YouTube Card](https://youtube-cards.audibert.dev/api/3sJCXoxgbHQ?background_color=000000&border_radius=0)](https://youtube.com/watch?v=3sJCXoxgbHQ)
-
 #### Technologies and tools
 
 ![PYTHON](https://img.shields.io/badge/python-000000?style=for-the-badge&logo=python&logoColor=white)
